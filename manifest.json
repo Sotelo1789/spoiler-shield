@@ -1,0 +1,12 @@
+{
+  "name": "SpoilerShield",
+  "version": "0.2.0",
+  "description": "Hide posts about your topics on Reddit, X and YouTube. Filter locally and mask unchecked media.",
+  "manifest_version": 3,
+  "minimum_chrome_version": "120",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "optional_host_permissions": ["https://*/*", "http://*/*"],
+  "background": { "service_worker": "worker.js" },
+  "action": { "default_popup": "popup.html", "default_title": "SpoilerShield" },
+  "options_page": "options.html"
+}
